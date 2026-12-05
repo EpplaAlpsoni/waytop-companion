@@ -20,6 +20,8 @@ Waytop is a native floating video overlay for Wayland compositors. It allows vid
 
 My modified version focuses on improving the user experience and providing compatibility with my Firefox extension.
 
+![Waytop Companion interface](example.png)
+
 ## Modifications
 
 - Redesigned playback interface.
